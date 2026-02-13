@@ -48,13 +48,15 @@
       },
       "Silksong.AssetHelper": {
         "type": "Direct",
-        "requested": "[1.0.0, )",
-        "resolved": "1.0.0",
-        "contentHash": "53mNGEsiqYTq2cI6ikNb8sp6yyeU7dyRuCcugOu3gisTfpvqpY3QMvMSOnM7bxkCiO7/Ire20gQ5cE522J+PXQ==",
+        "requested": "[1.2.1, )",
+        "resolved": "1.2.1",
+        "contentHash": "iZhwQeAI9IgXmNVp622tSbxBlV8wYQ0uRtkVxOqJiNVC/djs5k93bontVz21JcFrXAWk04qKU76ybPyc0JlfCw==",
         "dependencies": {
+          "AssetHelperLib": "0.11.0",
+          "AssetsTools.NET": "3.0.3",
           "BepInEx.Core": "5.4.21",
           "HarmonyX": "2.9.0",
-          "MonoDetour": "0.7.9",
+          "MonoDetour": "0.7.10",
           "UnityEngine.Modules": "6000.0.50"
         }
       },
@@ -81,6 +83,16 @@
         "resolved": "6000.0.50",
         "contentHash": "hEFz1r4NGzeYXPY2yPh+/btcnwVB6EnEeRjDMCVNi19PD7VvRMvJeu46x1dNH9jYkT0B/ZXuyMBYiuI7YlRnKw=="
       },
+      "AssetHelperLib": {
+        "type": "Transitive",
+        "resolved": "0.11.0",
+        "contentHash": "1YIHnp3S+gBLa1NzFTtSmMFA+zT7D0mCgCPqPhVa4pv5CKpJQgSiZPeiRxzMDvDMK0sdGa6O6/Uuh1pPIrBYlw=="
+      },
+      "AssetsTools.NET": {
+        "type": "Transitive",
+        "resolved": "3.0.3",
+        "contentHash": "U6qH5K6wuu1fqrR33+YBRECaSgl3/vOUzuOrdvduhdNph0irMW5sspG6z0N5v2dm/sg+bRcbaaTQIit9v7yxeg=="
+      },
       "BepInEx.BaseLib": {
         "type": "Transitive",
         "resolved": "5.4.20",
@@ -103,8 +115,8 @@
       },
       "MonoDetour": {
         "type": "Transitive",
-        "resolved": "0.7.9",
-        "contentHash": "vTYpJxV51Tsjrycjt04bEGrKMIQqa/c8wf+KpqF2JhXu19ijG8k4cMeT2bXAOqCuy6e/7gn1eaBNM8yQKP847Q==",
+        "resolved": "0.7.10",
+        "contentHash": "st/61d+jjzIN/TfxU8gwTiD9NWhG36yiIRdo3ANcV1bpQhOr/i2WYUJ3j/Omi00+yX+kfwzMu43ygDufELWw/g==",
         "dependencies": {
           "MonoMod.RuntimeDetour": "21.12.13.1"
         }
